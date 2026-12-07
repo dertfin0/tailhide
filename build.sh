@@ -7,4 +7,3 @@ pyinstaller \
 	--onefile \
 	--noupx \
 	tailhide.py
-

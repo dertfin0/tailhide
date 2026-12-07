@@ -70,7 +70,6 @@ if __name__ == "__main__":
         print("Invalid arguments. Try th --help")
         sys.exit(0)
 
-
     if args.hide:
         if args.image and args.file and args.password:
             try:
